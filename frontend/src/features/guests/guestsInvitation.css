@@ -1,0 +1,11 @@
+.guest-invitation-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;margin-top:18px;padding:20px;background:#fff;border:1px solid #ddd9d1;border-radius:7px;box-shadow:0 4px 20px -2px rgba(37,41,35,.03)}
+.guest-invitation-panel h2{margin:2px 0 0;font:400 1.4rem 'EB Garamond',Georgia,serif;letter-spacing:-.025em}
+.guest-invitation-panel p:last-child{max-width:660px;margin:7px 0 0;color:#60665e;font:.59rem Manrope,Arial,sans-serif;line-height:1.65}
+.guest-invitation-panel-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.guest-invitation-panel-actions button,.guest-invitation-link button{padding:9px 12px;border:1px solid #d1cec6;border-radius:4px;background:#fff;color:#252923;font:.56rem Manrope,Arial,sans-serif;cursor:pointer}
+.guest-invitation-panel-actions button:last-child{color:#984740}
+.guest-invitation-panel-actions button:disabled{opacity:.55;cursor:wait}
+.guest-invitation-link{grid-column:1/-1;display:flex;gap:9px;align-items:end;padding-top:14px;border-top:1px solid #ece9e2}
+.guest-invitation-link label{display:grid;flex:1;gap:5px;color:#666c64;font:.5rem Manrope,Arial,sans-serif}
+.guest-invitation-link input{width:100%;min-height:37px;padding:8px 10px;border:1px solid #d8d5cd;border-radius:4px;background:#faf9f6;color:#42483f;font:.55rem Manrope,Arial,sans-serif}
+@media(max-width:700px){.guest-invitation-panel{grid-template-columns:1fr}.guest-invitation-panel-actions{justify-content:flex-start}.guest-invitation-link{grid-column:auto;align-items:stretch;flex-direction:column}}

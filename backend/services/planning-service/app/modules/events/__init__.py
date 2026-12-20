@@ -1,0 +1,1 @@
+"""Wedding event management module."""

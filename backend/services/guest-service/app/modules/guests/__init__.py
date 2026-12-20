@@ -1,0 +1,1 @@
+"""Guest household management."""
